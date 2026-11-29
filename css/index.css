@@ -811,6 +811,113 @@ tr > td.color-gris {
 }
 
 /* =========================================================
+   MI HISTORIA DEPORTIVA
+   ========================================================= */
+.historia-intro p {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    margin: 32px 0 8px;
+}
+
+.historia-deportes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.historia-tarjeta {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--primary);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    padding: 20px 22px;
+}
+
+.historia-tarjeta h3,
+.historia-contenido h3 {
+    margin: 0 0 8px;
+    padding: 0;
+    border: none;
+    font-size: 1.35rem;
+    font-weight: 900;
+    text-transform: none;
+    letter-spacing: -0.02em;
+}
+
+.historia-tarjeta p,
+.historia-contenido p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.historia-etiqueta {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #1a1300;
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.historia-linea {
+    list-style: none;
+    position: relative;
+    margin: 20px 0;
+    padding-left: 32px;
+}
+
+.historia-linea::before {
+    content: "";
+    position: absolute;
+    top: 6px;
+    bottom: 6px;
+    left: 9px;
+    width: 3px;
+    border-radius: 3px;
+    background: linear-gradient(var(--primary), var(--accent));
+}
+
+.historia-hito {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.historia-hito::before {
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: -29px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 3px solid var(--accent);
+}
+
+.historia-year {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--accent);
+    font-size: 1.6rem;
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -0.02em;
+}
+
+.historia-contenido {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    padding: 16px 20px;
+}
+
+/* =========================================================
    DISEÑO ADAPTABLE
    ========================================================= */
 @media (max-width: 1024px) {
