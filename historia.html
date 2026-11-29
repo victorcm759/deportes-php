@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi historia deportiva</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="shortcut icon" href="images/circle-icon.png" type="image/x-icon">
+</head>
+
+<body>
+    <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-lateral" aria-label="Abrir menú">
+        <span class="menu-toggle-barra"></span>
+        <span class="menu-toggle-barra"></span>
+        <span class="menu-toggle-barra"></span>
+    </button>
+    <div id="menu-fondo"></div>
+    <nav id="menu-lateral" aria-hidden="true">
+        <div class="menu-lateral-cabecera">
+            <span>Menú</span>
+            <button id="menu-cerrar" type="button" aria-label="Cerrar menú">&times;</button>
+        </div>
+        <ul class="menu-lateral-lista">
+            <li><a href="index.php">Inicio</a></li>
+            <li><a href="medallero.php">Registro de medallas</a></li>
+            <li><a href="partidos.php">Resultados de partidos de boccia</a></li>
+            <li><a href="competiciones.php">Registro de competiciones</a></li>
+            <li><a href="pasado/pasado.php">Temporadas pasadas</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <img src="images/logo.jpg" alt="Logo">
+        <h1>Mi historia deportiva</h1>
+        <h2>Víctor Català Mendoza</h2>
+    </header>
+    <h3>&copy; 2026 Víctor Català Mendoza</h3>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
