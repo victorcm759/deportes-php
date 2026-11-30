@@ -61,7 +61,7 @@ INSERT INTO partidos (tipo, division, participante, fase, miColor, colorRival, f
 ('Nacional', 'Individual', 'Ramon Prat', 'Pool', 'Rojo', 'Azul', '2026-06-13', 'Castellón de la Plana', 'Castellón', 'Comunidad Valenciana', 'España', 3, 0, 0, 3, 3, 0, 0, 2, null, null, '6', '5', 'Victoria'),
 ('Autonómico', 'Individual', 'Meritxell Pinto', 'Pool', 'Azul', 'Rojo', '2026-11-29', 'Molins de Rei', 'Barcelona', 'Cataluña', 'España', 1, 0, 0, 4, 0, 1, 0, 1, null, null, '1', '6', 'Victoria'),
 ('Autonómico', 'Individual', 'Ramon Prat', 'Pool', 'Azul', 'Rojo', '2026-11-29', 'Molins de Rei', 'Barcelona', 'Cataluña', 'España', 1, 0, 2, 0, 2, 0, 4, 0, null, null, '9', '0', 'Derrota')
--- ('', '', '', '', '', '', '2026', '', '', '', 'España', 0, 0, 0, 0, 0, 0, 0, 0, null, null, '', '', ''),
+-- ('', '', '', '', '', '', '2027', '', '', '', 'España', 0, 0, 0, 0, 0, 0, 0, 0, null, null, '', '', ''),
 ;
 
 INSERT INTO participantes_nacionales (nombre, club, provincia, comunidad, year) VALUES
