@@ -59,8 +59,8 @@ INSERT INTO partidos (tipo, division, participante, fase, miColor, colorRival, f
 ('Autonómico', 'Individual', 'Lucía Rovira', 'Triangular', 'Azul', 'Rojo', '2026-05-24', 'Cornellà de Llobregat', 'Barcelona', 'Cataluña', 'España', 1, 0, 0, 1, 1, 0, 1, 0, null, null, '3', '1', 'Derrota'),
 ('Nacional', 'Individual', 'José Miguel Ramón', 'Pool', 'Azul', 'Rojo', '2026-06-13', 'Castellón de la Plana', 'Castellón', 'Comunidad Valenciana', 'España', 3, 0, 2, 0, 1, 0, 0, 2, null, null, '6', '2', 'Derrota'),
 ('Nacional', 'Individual', 'Ramon Prat', 'Pool', 'Rojo', 'Azul', '2026-06-13', 'Castellón de la Plana', 'Castellón', 'Comunidad Valenciana', 'España', 3, 0, 0, 3, 3, 0, 0, 2, null, null, '6', '5', 'Victoria'),
-('Autonómico', 'Individual', '', 'Pool', 'Azul', 'Rojo', '2026-11-29', 'Molins de Rei', 'Barcelona', 'Cataluña', 'España', 1, 0, 0, 4, 0, 1, 0, 1, null, null, '1', '6', 'Victoria'),
-('Autonómico', 'Individual', '', 'Pool', 'Azul', 'Rojo', '2026-11-29', 'Molins de Rei', 'Barcelona', 'Cataluña', 'España', 1, 0, 2, 0, 2, 0, 4, 0, null, null, '9', '0', 'Derrota')
+('Autonómico', 'Individual', 'Meritxell Pinto', 'Pool', 'Azul', 'Rojo', '2026-11-29', 'Molins de Rei', 'Barcelona', 'Cataluña', 'España', 1, 0, 0, 4, 0, 1, 0, 1, null, null, '1', '6', 'Victoria'),
+('Autonómico', 'Individual', 'Ramon Prat', 'Pool', 'Azul', 'Rojo', '2026-11-29', 'Molins de Rei', 'Barcelona', 'Cataluña', 'España', 1, 0, 2, 0, 2, 0, 4, 0, null, null, '9', '0', 'Derrota')
 -- ('', '', '', '', '', '', '2026', '', '', '', 'España', 0, 0, 0, 0, 0, 0, 0, 0, null, null, '', '', ''),
 ;
 
